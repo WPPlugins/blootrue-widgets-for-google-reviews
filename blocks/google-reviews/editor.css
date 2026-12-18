@@ -1,0 +1,59 @@
+.btgr-block__card {
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 14px 16px;
+	background: #fff;
+}
+
+.btgr-block__head {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.btgr-block__head strong {
+	display: block;
+	font-size: 14px;
+	color: #1e1e1e;
+}
+
+.btgr-block__icon {
+	width: 28px;
+	height: 28px;
+	flex: 0 0 28px;
+}
+
+.btgr-block__meta {
+	display: block;
+	font-size: 12px;
+	color: #757575;
+	word-break: break-all;
+}
+
+.btgr-block__note {
+	margin: 10px 0 0;
+	font-size: 12px;
+	color: #757575;
+}
+
+.btgr-block__preview {
+	display: block;
+	width: 100%;
+	min-height: 420px;
+	margin-top: 12px;
+	border: 0;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.btgr-block__links {
+	margin: 12px 0 0;
+	font-size: 12px;
+}
+
+.btgr-block__placeholder-links {
+	display: flex;
+	gap: 16px;
+	width: 100%;
+	margin-top: 4px;
+}

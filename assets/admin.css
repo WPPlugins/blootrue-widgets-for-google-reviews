@@ -1,0 +1,168 @@
+.btgr-admin__title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.btgr-admin__grid {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+	gap: 20px;
+	margin-top: 16px;
+}
+
+@media (max-width: 960px) {
+	.btgr-admin__grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.btgr-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 18px 20px;
+	margin-bottom: 20px;
+}
+
+.btgr-card h2 {
+	margin: 0 0 8px;
+	font-size: 16px;
+}
+
+.btgr-card--muted {
+	background: #f6f7f7;
+}
+
+.btgr-admin__row {
+	display: flex;
+	gap: 24px;
+	flex-wrap: wrap;
+}
+
+.btgr-table code {
+	font-size: 12px;
+}
+
+.btgr-table__actions {
+	text-align: right;
+	white-space: nowrap;
+}
+
+.btgr-id {
+	color: #757575;
+}
+
+.btgr-copy {
+	margin-left: 6px;
+	vertical-align: middle;
+}
+
+.btgr-steps {
+	margin: 8px 0 0 18px;
+}
+
+.btgr-steps li {
+	margin-bottom: 8px;
+}
+
+/* Connect + pick */
+.btgr-card--connect {
+	border-color: #5b89ed;
+}
+
+.btgr-connect__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.btgr-warn {
+	color: #996800;
+}
+
+.btgr-pick {
+	margin: 12px 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid #f0f0f1;
+}
+
+.btgr-pick__row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	padding: 10px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.btgr-pick__row form {
+	margin: 0;
+}
+
+.btgr-pick__thumb {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 36px;
+	width: 36px;
+	height: 36px;
+	border-radius: 8px;
+	background: #fff6dd;
+	color: #f5a524;
+	font-size: 18px;
+}
+
+.btgr-pick__text {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.btgr-pick__meta {
+	color: #757575;
+	font-size: 12px;
+}
+
+.btgr-pick__added {
+	color: #008a20;
+	font-weight: 600;
+}
+
+.btgr-paste summary {
+	cursor: pointer;
+}
+
+.btgr-paste[open] summary {
+	margin-bottom: 8px;
+}
+
+.btgr-intro {
+	margin: 10px 0 16px 18px;
+}
+
+.btgr-intro li {
+	margin-bottom: 6px;
+}
+
+.btgr-empty {
+	margin: 12px 0;
+	padding: 12px 14px;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.btgr-create {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+}
+
+.btgr-shared,
+.btgr-others {
+	margin-top: 12px;
+}
